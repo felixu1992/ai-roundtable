@@ -6,25 +6,11 @@
 
 {{human_context}}
 
---- Round 1: 独立分析 ---
-
-[Codex]:
-{{codex_round1}}
-
-[Claude]:
-{{claude_round1}}
-
---- Round 2: 互相 Critique ---
-
-[Codex]:
-{{codex_round2}}
-
-[Claude]:
-{{claude_round2}}
+{{full_discussion_history}}
 
 ---
 
-请基于以上讨论，生成一份结构化的决策包。请严格按照以下 JSON 格式输出（不要输出 JSON 以外的内容）：
+请基于以上所有讨论，生成一份结构化的决策包。请严格按照以下 JSON 格式输出（不要输出 JSON 以外的内容）：
 
 ```json
 {
