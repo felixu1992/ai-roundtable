@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .idea/
+node_modules/
+dist/
+target/
+*.egg-info/
+build/
